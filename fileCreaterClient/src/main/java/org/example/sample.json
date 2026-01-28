@@ -1,0 +1,69 @@
+{
+  "bollywoodMovies": [
+    {
+      "id": 101,
+      "title": "Dil Ki Udaan",
+      "genre": ["Romance", "Drama"],
+      "releaseYear": 2018,
+      "director": "Rohit Malhotra",
+      "cast": ["Aarav Mehra", "Kritika Sharma", "Vikram Joshi"],
+      "rating": 7.4,
+      "boxOfficeCr": 85.6,
+      "language": "Hindi",
+      "durationMin": 142
+    },
+    {
+      "id": 102,
+      "title": "Mumbai Nights",
+      "genre": ["Thriller", "Crime"],
+      "releaseYear": 2021,
+      "director": "Neha Kapoor",
+      "cast": ["Rohan Khanna", "Simran Patel", "Aditya Verma"],
+      "rating": 8.1,
+      "boxOfficeCr": 132.4,
+      "language": "Hindi",
+      "durationMin": 128
+    },
+    {
+      "id": 103,
+      "title": "Desi Superheroes",
+      "genre": ["Action", "Comedy"],
+      "releaseYear": 2019,
+      "director": "Kunal Arora",
+      "cast": ["Varun Sethi", "Pooja Nair", "Manish Tandon"],
+      "rating": 6.9,
+      "boxOfficeCr": 64.2,
+      "language": "Hindi",
+      "durationMin": 150
+    },
+    {
+      "id": 104,
+      "title": "Ishq Express",
+      "genre": ["Romance", "Comedy"],
+      "releaseYear": 2022,
+      "director": "Anjali Deshmukh",
+      "cast": ["Rahul Bansal", "Neeti Rao", "Siddharth Iyer"],
+      "rating": 7.8,
+      "boxOfficeCr": 110.9,
+      "language": "Hindi",
+      "durationMin": 135
+    },
+    {
+      "id": 105,
+      "title": "Veer of Punjab",
+      "genre": ["Action", "Drama"],
+      "releaseYear": 2020,
+      "director": "Harpreet Singh",
+      "cast": ["Gurpreet Malhotra", "Tanya Gill", "Amit Oberoi"],
+      "rating": 7.2,
+      "boxOfficeCr": 95.3,
+      "language": "Hindi",
+      "durationMin": 148
+    }
+  ],
+  "metadata": {
+    "generatedBy": "ChatGPT",
+    "generatedOn": "2026-01-28",
+    "note": "All movie names and details are randomly generated for demo/testing purposes."
+  }
+}
